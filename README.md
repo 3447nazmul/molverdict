@@ -2,7 +2,7 @@
 
 ![molverdict demo](examples/demo.png)
 
-SMILES in, clean structure picture and exact formula/mass out. One tiny pure-Rust binary (507 KB, zero crates,
+SMILES in, clean structure picture and exact formula/mass out. One tiny pure-Rust binary (520 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
